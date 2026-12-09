@@ -3,28 +3,28 @@
  <div class="ui huge header"><%=student.name%></div>
  <table class="ui table">
      <tr>
-         <th><p><%-student.roll%></p></th>
+         <th><p><%=student.roll%></p></th>
      </tr>
      <tr>
          <th><span><%=student.created.toDateString()%></span></th>
      </tr>
      <tr>
-         <th><p><%-student.dept%></p> </th>
+         <th><p><%=student.dept%></p> </th>
      </tr>
      <tr>
-         <th><p><%-student.gender%></p></th>
+         <th><p><%=student.gender%></p></th>
      </tr>
      <tr>
-         <th><%- student.company %></th>
+         <th><%= student.company %></th>
      </tr>
      <tr>
-         <th><%- student.placement %></th>
+         <th><%= student.placement %></th>
      </tr>
      <tr>
-         <th><%- student.placed %></th>
+         <th><%= student.placed %></th>
      </tr>
      <tr>
-            <th><%- student.package %></th>
+            <th><%= student.package %></th>
         </tr>
     </table>
     <a class="ui orange basic button" href="/students/<%=student._id%>/edit">Edit</a>
